@@ -16,3 +16,11 @@ venv/
 **/node_modules
 /versioned/
 *.DS_Store
+
+# Build artifacts
+**/target/
+dist/
+build/
+coverage/
+*.log
+*.tsbuildinfo
